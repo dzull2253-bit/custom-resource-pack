@@ -25,17 +25,3 @@ Resource pack custom rank bergaya pixel-art untuk server **Minecraft Paper 26.3 
 | **Creator** | `MEDIA` | `#1DA1F2` | `\uE011` | `` |
 
 ---
-
-## Cara Instalasi
-
-### 1. Minecraft Java Edition (Server Side)
-Tambahkan baris berikut ke dalam `server.properties`:
-properties
-resource-pack= (link direact download dari cth:github atau dropbox) 
-resource-pack-sha1=<ISI_SHA1_DISINI>
-require-resource-pack=true
-
-
-### 2. Minecraft Bedrock editions (geyser spingot):
-Tambahkan file CustomRanks-Bedrock.mcpack ke dalam folder.
-(/plugins/geyser-spingot/pack/CustomRanks-Bedrock.mcpack.)
